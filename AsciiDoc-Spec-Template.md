@@ -13,7 +13,7 @@
 
 === Features
 <%
-    features.forEach { name, result, blocks, iterations, params ->
+    features.eachFeature { name, result, blocks, iterations, params ->
 %>
 ==== $name
 
